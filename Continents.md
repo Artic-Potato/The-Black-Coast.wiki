@@ -1,6 +1,6 @@
 # **The Continents**
 
-There are five main continents in this world: the titular Black Coast, the Blue Ice Tundra, the “New World,” the Dragon Islands, and the Island of Eternity. These continents have different cultures and races inhabiting their lands. Below you will find a general description of each continent and its areas of interest.
+There are five main continents in this world: the titular Black Coast, the Blue Ice Tundra, the “New World”, the Dragon Islands, and the Island of Eternity. These continents have different cultures and races inhabiting their lands. Below you will find a general description of each continent and its areas of interest.
 
 ## **The Black Coast**
 
