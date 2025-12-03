@@ -1,8 +1,3 @@
-Seja bem vindo a wiki da Costa Negra!
+# Welcome to the Black Coast Wiki.
 
-Este é um cenário para RPGs de mesa criado por mim, Marcos André Teixeira Dias, originalmente desenvolvido 
-com o propósito de servir como uma base genérica para campanhas com meus amigos, mas que rapidamente se tornou algo
-maior.
-
-Nesta wiki, você encontrará informações sobre as diferentes partes do mundo, entre estas, os continentes, cidades, culturas,
-religiões, etc.
+Here you will find informations regarding the world of the Black Coast a TTRPG setting created by me, Marcos André Teixeira Dias, initially as generic base for the games I ran for my friends, but that has grown into something much larger.
