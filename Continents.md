@@ -30,8 +30,8 @@ They were founded not long after the city itself by Lord Andre Lamellar the, at 
 
 The lord was taken to be treated for his wounds while the hunters and leatherworkers prepared the Beast's pelt, skull and claws as trophies. While recovering, Andre would explain that as he fought the Beast, they were surround by this pack of blue eyed white wolves who simply sat and watched as they fought. Andre knew he should be dead, he should have died by the Beast's first strike, but something compelled him to keep on fighting, to not just equal the creature's ferocity, but to surpass it. Eventually, though Andre could not say when, he was able to strike the Beast's very heart with his own bare hand, killing it. The wolves then stood up and approached him, bowing their heads in respect before leaving. Since then, Andre Lamellar is remenbered as The Black Hound of Ravenport and would go on to found the mercenary group alongside his wife, Angela Lumiere.
 
-Though he did not know it at the time of the founding, he had been granted the blessing of Lycanthropy by the god of beasts Fenrir for his unwavering resolve against the Beast of Darkness.
+Though he did not know it at the time of the founding, Andre had been granted the blessing of Lycanthropy by the god of beasts Fenrir for his unwavering resolve against the Beast of Darkness, his descendants still carry the blessing and are notable members of the guild to this day.
 
 ##### Black Rose Academy
 
-One of the most prestigious universities in the world, the academy is a melting pot of knowledge of all kinds
+One of the most prestigious universities in the world, the academy is a melting pot of knowledge of all kinds be it physical, philosophical, mystical, religious, ect, one can find many shelves filled with books on the subject and many scholars seeking to impart their knowledge onto others.
