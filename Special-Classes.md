@@ -18,6 +18,18 @@ The most brutal of the orders, their members train to fight the strongest of the
 
 They are equipped with a set of segmented plate armor and a weapon of their choice, both forged from a special arcane alloy called Ebony which enhances not only their magical abilities, but also their physical capabilities granting strength comparable to that of ogres and the speed of Leopards. Attempting to battle one is an unwise decision.
 
+Their simbol is the very ebony plate they wear, which should be enough warning to any intelligent creature.
+
 The order was founded by Finntan Morgan, one of the first Arcane Knights who, after losing all of his squad members to a great demon, would go on to spend 2 years in isolation inside his personal laboratory emerging only after succeeding in creating the first form of the Ebony alloy. Not long after, he would go on to found The Executioners alongside others that had lost their squads.
 
 Surprisingly, they possess the lowest in service mortality rate out of all the orders, unfortunately though, they also possess the highest "distortion" rate of the orders.
+
+#### Our Martyred Lady
+
+This knight order is primarily composed of female members and act as the shield of the of the Evercity, protecting supply lines and civilian habitations against the constant horde from the deep. They are the most publicly loved of the orders though they possess the highest mortality rate of the orders.
+
+Their symbol is an image of the late Aletta holding her broken sword.
+
+Founded in honor of Aletta Farnhame who through her sacrifice against a Black Crusade, ensured the safety of not only many other knights, but also tens of thousands of civilains.
+
+Aletta had been leading the evacuation effort during a Black Crusade when a massive creature broke through the barricade allowing many of it's lesser bretheren to pass alongside it. Aletta, a master sorceress and commander, ordered her man to fall back before she placed an arcane barrier between them and the creatures, she then proceeded to hold the creatures back through sheer arcane and martial prowess until all had escaped. When reinforcements finally arrived hours later, all that was found was her still standing dead body among a sea of corpses, still holding her broken sword, no creature had been able to move past her barrier.
