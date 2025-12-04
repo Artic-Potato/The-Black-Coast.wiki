@@ -37,3 +37,5 @@ Aletta, a master sorceress and commander, ordered her men to fall back before sh
 ## Flora Knights
 
 These wild raised warriors are the protectors of the will of nature itself, wielding it's power as their own.
+
+Flora knights are not an organized group, being more of a 
