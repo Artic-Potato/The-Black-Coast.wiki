@@ -2,7 +2,7 @@
 
 Though many of the traditional RPG enemies are present in this world, many of them are quite different from their traditional incarnations, be it by not being a common opponent or by their origins being cosiderably different.
 
-##Medusas
+## Medusas
 
 All medusas are an unfortunate tale of suffering in the form of a hybrid of humanoid and serpent of varying degrees.
 
