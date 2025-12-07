@@ -6,7 +6,7 @@ Though many of the traditional RPG enemies are present in this world, many of th
 
 A variant of the more common Dire Wolf, they are only found in what is now the Raven's Roost region of the Black Coast.
 
-Their fur is such a deep black that it appears to drain the light from the surrounding area, they possess two to three pairs of deep crimson eyes upon their heads and can reach an average speed of 40 miles an hour (65kmh).
+Their fur is such a deep black that it appears to drain the light from the surrounding area, they possess two to three pairs of deep crimson eyes upon their heads and can easily reach a speed of 45 miles an hour (72kmh).
 
 Being considerably larger than their more common cousins, easily reaching around 28ft in length, they are fearsome beasts said to be the bastard children of Yaldeboth. Though their possible godly lineage is merely a theory, they do possess notable magical properties, most notably their unaturaly silent steps and paralysing presence.
 
