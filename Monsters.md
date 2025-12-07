@@ -2,6 +2,16 @@
 
 Though many of the traditional RPG enemies are present in this world, many of them are quite different from their traditional incarnations, be it by not being a common opponent or by their origins being cosiderably different.
 
+## Black Hounds
+
+A variant of the more common Dire Wolf, they are only found in what is now the Raven's Roost region of the Black Coast.
+
+Their fur is such a deep black that it appears to drain the light from the surrounding area, they possess two to three pairs of deep crimson eyes upon their heads and can reach an average speed of 40 miles an hour (65kmh).
+
+Being considerably larger than their more common cousins, easily reaching around 28ft in length, they are fearsome beasts said to be the bastard children of Yaldeboth. Though their possible godly lineage is merely a theory, they do possess notable magical properties, most notably their unaturaly silent steps and paralysing presence.
+
+Encountering one is quite rare as they inhabit the deep forests of the region's interior, but encountering one is considered to be quite the bad omen, assuming one survives the encounter.
+
 ## Medusas
 
 All medusas are an unfortunate tale of suffering in the form of a hybrid of humanoid and serpent of varying degrees.
