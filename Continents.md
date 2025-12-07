@@ -42,6 +42,8 @@ The silver wolves stood up and howled in unison before approaching him, bowing t
 
 Though he did not know it at the time of his return, Andre had been granted the blessing of Lycanthropy by the god of beasts Fenrir for his willingness to sacrifice his own life to ensure the safety of his men and ferocity against what would have been an insurmountable foe, his descendants still carry the blessing and are notable members of the guild and local government to this day.
 
+<img width="783" height="239" alt="Captura de tela de 2025-12-07 04-22-28" src="https://github.com/user-attachments/assets/ce4bf105-bf5a-4d13-8616-f306539e56f4" />
+
 ##### Black Rose Academy
 
 One of the most prestigious universities in the world, the academy is a melting pot of knowledge of all kinds be it physical, philosophical, mystical, religious, ect, one can find many shelves filled with books on the subject and many scholars seeking to impart their knowledge onto others.
