@@ -8,7 +8,7 @@ A variant of the more common Dire Wolf, they are only found in what is now the R
 
 Their fur is such a deep black that it appears to drain the light from the surrounding area, they possess two to three pairs of deep crimson eyes upon their heads and can easily reach a speed of 45 miles an hour (72kmh).
 
-Being considerably larger than their more common cousins, easily reaching around 28ft in length and 14ft in height, they are fearsome beasts said to be the bastard children of Yaldeboth. Though their possible godly lineage is merely a theory, they do possess some magical properties, most notably their unaturaly silent steps and paralysing presence.
+Being considerably larger than their more common cousins, easily reaching around 24ft in length and 12ft in height, they are fearsome beasts said to be the bastard children of Yaldeboth. Though their possible godly lineage is merely a theory, they do possess some magical properties, most notably their unaturaly silent steps and paralysing presence.
 
 Encountering one is quite rare as they inhabit the deep forests of the region's interior, but encountering one is considered to be quite the bad omen, assuming one survives the encounter.
 
