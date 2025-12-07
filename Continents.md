@@ -20,7 +20,7 @@ Though, these benefits do not come without a price, the region has been known to
 
 #### **Ravenport**
 
-The central city of the Raven's Roost region and capital of the Dukedom of Lamellar, this portuary town located in the south-central cost of the continent is home to many important groups, a few examples being: The Black Hound's Consort, the Black Rose Academy, The Crows and The Southern Coast Trading Company.
+The central city of the Raven's Roost region and capital of the Dukedom of Lamellar, this portuary town located in the south-central cost of the continent is home to many important groups, a few examples being: The Black Wolf's Consort, the Black Rose Academy, The Crows and The Southern Coast Trading Company.
 
 ##### **The Black Wolf's Consort**
 
@@ -28,19 +28,19 @@ The largest mercenary and "adventurer" guild in the region, they act not only as
 
 They were founded not long after the city itself by Lord Andre Lamellar the, at the time, Duke's oldest son who, originally gatthered a large hunting party to kill an absolutelly massive Black Hound, that had been named "The Beast of Darkness". 
 
-The fight began well for the hunting party, managing to trap the creature and getting many good hits against, unfortunatelly it managed to free itself and began to rip through the group, prompting Andre to order his men to run and return to the safety of the city while he held back the wolf so that they could escape. 
+The fight began well for the hunting party, managing to trap the creature and getting many good hits against it, but unfortunatelly it managed to free itself ripping through the group, prompting Andre to order his men to run and return to the safety of the city while he held back the wolf so that they could escape. 
 
-Many days would pass afterwards with no knowledge of the lord's fate, until his wounded and delirious self managed to drag the Beast's corpse to the city's gates, closing a distance that would have taken close to a week on horseback, in only a few days on foot.
+Many days would pass with no knowledge of the lord's fate, until his wounded and delirious self managed to drag the Beast's corpse to the city's gates, closing a distance that would have taken close to a week on horseback, in only a few days on foot. His father, siblings and, at the time, to be wife, Angella Lumiere, ran to the gates to welcome him as he made his triumphant return before he colapsed, uncounsious, onto Angella's arms.
 
 The lord was taken to be treated for his wounds while the hunters and leatherworkers prepared the Beast's pelt, skull and claws as trophies. 
 
-While recovering, Andre would explain that he could not remember much, as if he had been slipping in and out of consiousness for the last few days, but as he fought the Beast, they were surrounded by a group of silver furred wolves that simply sat at the edge of the impromptu arena and watched.
+While recovering, Andre would explain that he could not remember much, as he had been slipping in and out of consiousness for the last few days, but as he fought the Beast, they were surrounded by a group of silver furred wolves that simply sat at the edge of the impromptu arena and watched.
 
-Andre knew he should be dead, he should have died by the Beast's first strike, but something compelled him to keep on fighting, to not just equal the creature's ferocity, but to surpass it almost as if he was to become a monster himself if he wished to live. Andre could not say when nor how, but the battle's end came when he struck the Beast's heart with his bare hand, piercing its chest and the still beating organ out. 
+Andre knew he should be dead, he should have died by the Beast's first strike, but something compelled him to keep on fighting, to not just equal the creature's ferocity but to surpass it, almost as if he was to become a monster himself if he wished to live. Andre could not say when nor how, but the battle's end came when he struck the Beast's heart with his bare hand, piercing its chest and ripping the still beating organ out. 
 
-The wolves stood up and howled in unison before approaching him, bowing their heads in respect before leaving. Since then, Andre Lamellar is remenbered as The Black Wolf of Ravenport and would go on to found the mercenary group alongside his wife, Angela Lumiere who ran the guild for most of her life, granting it its name, "The Black Wolf' Consort".
+The silver wolves stood up and howled in unison before approaching him, bowing their heads in respect before leaving. Since then, Andre Lamellar is remenbered as The Black Wolf of Ravenport and would go on to found the mercenary group alongside his wife, who ran the guild for most of her married life, granting it its name, "The Black Wolf's Consort".
 
-Though he did not know it at the time of his return, Andre had been granted the blessing of Lycanthropy by the god of beasts Fenrir for his willingness to sacrifice his own life to ensure the safety of his men, his descendants still carry the blessing and are notable members of the guild and local government to this day.
+Though he did not know it at the time of his return, Andre had been granted the blessing of Lycanthropy by the god of beasts Fenrir for his willingness to sacrifice his own life to ensure the safety of his men and ferocity against what would have been an insurmountable foe, his descendants still carry the blessing and are notable members of the guild and local government to this day.
 
 ##### Black Rose Academy
 
