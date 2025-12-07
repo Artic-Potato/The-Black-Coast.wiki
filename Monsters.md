@@ -1,4 +1,4 @@
-# "Monsters"
+# Monsters
 
 Though many of the traditional RPG enemies are present in this world, many of them are quite different from their traditional incarnations, be it by not being a common opponent or by their origins being cosiderably different.
 
