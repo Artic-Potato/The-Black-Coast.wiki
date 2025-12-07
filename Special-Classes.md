@@ -42,4 +42,4 @@ Flora knights are not an organized group, being more of a general ideal with fol
 
 These "knights" possess most of the same abilities as druids, but the magic of the forest has changed their very bodies, granting them additional abilities and physical traits, such as claws, fangs, wooden flesh, etc, these changes are as varied as the very nature they are sworn to protect.
 
-Flora knights are usually shapped by the area they inhabit and protect, a knight from a desert will be different from one the inhabits a forest.
+Flora knights are usually shapped by the area they inhabit and protect, a knight from a desert will be different from one that inhabits a forest.
