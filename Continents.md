@@ -26,7 +26,9 @@ The central city of the Raven's Roost region and capital of the Dukedom of Lamel
 
 The largest mercenary and "adventurer" guild in the region, they act not only as the city's  military, but also as a sort of job center, where freelancers can find all sorts of vetted jobs for decent pay.
 
-They were founded not long after the city itself by Lord Andre Lamellar the, at the time, Duke's oldest son who, originally gatthered a large hunting party to kill an absolutelly massive Black Hound, that had been named "The Beast of Darkness". The fight began well for the hunting party, managing to trap the creature and getting many good hits against, unfortunatelly it managed to free itself and began to rip through the group, prompting Andre to order his men to run and return to the safety of the city while he held back the wolf so that they could escape. 
+They were founded not long after the city itself by Lord Andre Lamellar the, at the time, Duke's oldest son who, originally gatthered a large hunting party to kill an absolutelly massive Black Hound, that had been named "The Beast of Darkness". 
+
+The fight began well for the hunting party, managing to trap the creature and getting many good hits against, unfortunatelly it managed to free itself and began to rip through the group, prompting Andre to order his men to run and return to the safety of the city while he held back the wolf so that they could escape. 
 
 Many days would pass afterwards with no knowledge of the lord's fate, until his wounded and delirious self managed to drag the Beast's corpse to the city's gates, closing a distance that would have taken close to a week on horseback, in only a few days on foot.
 
