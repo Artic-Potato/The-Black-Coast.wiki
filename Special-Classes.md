@@ -28,11 +28,11 @@ Surprisingly, they possess the lowest in service mortality rate out of all the o
 
 This knight order is primarily composed of female members and acts as the shield of the Evercity, protecting supply lines and civilian habitations against the constant horde from the deep. They are the most publicly loved order though they possess the highest mortality rate of the orders.
 
-Their symbol is an image of the late Aletta holding her broken sword.
-
 Founded in honor of Aletta Farnhame who through her sacrifice against a Black Crusade, ensured the safety of not only many other knights, but also hundreds of thousands of civilains.Aletta had been leading the evacuation effort during a Black Crusade when a massive creature broke through the barricade allowing many of it's lesser bretheren to pass alongside it. 
 
 Aletta, a master sorceress and commander, ordered her men to fall back before she placed an arcane barrier between them and the creatures, she then proceeded to hold the creatures back through sheer arcane and martial prowess until all had escaped. When reinforcements finally arrived hours later, all that was found was her still standing body among a sea of corpses, still holding her broken sword, no creature had been able to move past her barrier.
+
+Their symbol is an image of the late Aletta holding her broken sword.
 
 ## Flora Knights
 
