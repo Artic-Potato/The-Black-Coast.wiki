@@ -6,9 +6,9 @@ Many individuals in the world of the Black Coast do not fit the structure of sta
 
 These warrior of blade and magic are the sworn defenders of the Evercity, building their strongholds among it's eternaly growing architecture. Their mission is to ensure that the creatures that dwell in the forgotten depths of the Evercity never see the light of the surface, combining martial prowess with the power of the arcane, no foe can stand in their way.
 
-They are selected at a young age based on their arcane afinity, the process is made in a large event in the Infinite Plaza where parents of all lineages bring their children so that they may take the test, those that succeed a then taken in by the order and trained for the next decade. Out of every ten initiates, only 4 survive their training and only one survives their first decade of service.
+They are selected at a young age based on their arcane afinity, the process is made in a large event in the Infinite Plaza where parents of all lineages bring their children so that they may take the test, those that succeed are then taken in by the order and trained for the next decade. Out of every ten initiates, only four survive their training and only one survives their first decade of service.
 
-Due to the nature of the Evercity's depths, the longer one spends there, the higher the probability of becoming "Distorted", slowly transforming into a creature of the deep, very few retain their minds through this process, though some retain memories of their purpose, continuing to hunt and fight other creatures of the deep.
+Due to the nature of the Evercity's depths, the longer one spends there, the higher the probability of becoming "Distorted", slowly transforming into a creature of the deep, very few retain their minds through this process, though some retain memories of their purpose, continuing to hunt and fight other creatures.
 
 ### Notable Orders
 
