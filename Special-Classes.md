@@ -38,8 +38,8 @@ Aletta, a master sorceress and commander, ordered her men to fall back before sh
 
 These wild raised warriors are the protectors of the will of nature itself, wielding it's power as their own.
 
-Flora knights are not an organized group, being more of a general ideal with followers being found all over the world, even then, it is incredibly uncommon for one to become a Flora Knight willingly, most join the life after being abandones in the wilderness at a young age, some as early as before their first year of life. They are then raised by either a Flora Knight, a local circle of druids or the wilderness itself, either way, wathever old life they had is forgotten.
+Flora knights are not an organized group, being more of a general ideal with followers found all over the world, even then, it is incredibly uncommon for one to become a Flora Knight willingly, most join the life after being abandoned in the wilderness at a young age, some as early as before their first year of life. They are then raised by either a Flora Knight, a local circle of druids or the wilderness itself, either way, whatever old life they had is forgotten.
 
 These "knights" possess most of the same abilities as druids, but the magic of the forest has changed their very bodies, granting them additional abilities and physical traits, such as claws, fangs, wooden flesh, etc, these changes are as varied as the very nature they are sworn to protect.
 
-Flora knights are usually shapped by the area they inhabit and protect, a knight from a desert will be different from one that inhabits a forest.
+Flora knights are shapped by the area they inhabit and protect, a knight from a desert will be different from one that inhabits a forest.
