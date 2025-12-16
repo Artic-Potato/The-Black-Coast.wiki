@@ -14,9 +14,9 @@ In the old age, they built great cities across the lands of the world, absolute 
 
 As time went on, they grew more and more "native" to the mortal world they inhabited and began to lose their connection to their divine progenitor, giving birth to what become Humanity and the Minu'Re.
 
-## Notable members
+### Notable members
 
-Azriel Steiner, Hero of Palatine Crossing
+#### Azriel Steiner, Hero of Palatine Crossing
 
 Ariel had begun his life as the son of a simple farmer, but would join the army shortly after reaching adulthood in the hopes that it would allow him to see the world. Though most of his military career was nothing of note, it was during a massive battle against the old elven empire at the height of the War of Eternity that he would make history.
 
@@ -26,4 +26,10 @@ His prayers were answered when a ray of pure light fell upon him from the heaven
 
 Though in the end Azriel's body could not withstand the power that coursed through him, as long as he stood, no soldier could fall. He was honored posthumously with the winged star, the greatest military honour in the empire.
 
-# 
+# Humans
+
+Currently the most numerous of the races, humans are the uncontested masters of versatility among the many inhabitants of the world.
+
+# Minu'Re (smallfolk)
+
+The smaller cousins of humanity, these short stout humanoids share much with their larger relatives in terms of cultural and physical traits.
