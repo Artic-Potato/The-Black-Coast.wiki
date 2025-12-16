@@ -43,3 +43,13 @@ Flora knights are not an organized group, being more of a general ideal with fol
 These "knights" possess most of the same abilities as druids, but the magic of the forest has changed their very bodies, granting them additional abilities and physical traits, such as claws, fangs, wooden flesh, etc, these changes are as varied as the very nature they are sworn to protect.
 
 Flora knights are shapped by the area they inhabit and protect, a knight from a desert will be different from one that inhabits a forest.
+
+### Notable Members
+
+#### Oswald, The Flesh Tearer
+
+Oswald began his life as a flora knight after his parents hid him from the prosecution of the "Court of Lilies", a group of racial supremacists and religious extremists that sought to cleanse the world of "uncivilised" folk.
+
+Born to a poor family of farmers, Oswald was barely a year old when his home village was burnt to the ground by agents of the court, his parents gave their lives to hide him, knowing that a circle of druids lived in the neighboring woods, they hoped he would be taken to safety by them. They were correct.
+
+Oswald was then raised by the druids, learning all there was about the natural world and the delicate balance between society and the wilderness.
