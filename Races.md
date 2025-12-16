@@ -26,6 +26,10 @@ His prayers were answered when a ray of pure light fell upon him from the heaven
 
 Though in the end Azriel's body could not withstand the power that coursed through him, as long as he stood, no soldier could fall. He was honored posthumously with the winged star, the greatest military honour in the empire.
 
+# Dwarves
+
+# Elves
+
 # Humans
 
 Currently the most numerous of the races, humans are the uncontested masters of versatility among the many inhabitants of the world.
