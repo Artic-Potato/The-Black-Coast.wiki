@@ -54,11 +54,9 @@ Born to a poor family of farmers, Oswald was barely a year old when his home vil
 
 Oswald was then raised by the druids, learning all there was about the natural world and the delicate balance between society and the wilderness. 
 
-All was well until he was fifteen when a group of rich farmers linked to the court sought to expand their lands by setting fire onto the evergreen forest he had come to call his home.
+All was well until he was fifteen when a group of rich farmers linked to the court sought to expand their lands by setting fire onto the evergreen forest he inhabited alongside his adoptive family. The druids did all they could to control the wildfire, but it was too much for their aged bodies to withstand, leaving Oswald an orphan once more.
 
-The druids did all they could to control the wildfire, but it was too much for their aged bodies to withstand, leaving Oswald an orphan once more.
-
-Consumed by rage, he donned the pelt cloak of the arch-druid and began his hunt for those responsible for his misery.
+Consumed by rage, he donned the pelt cloak of the arch-druid and began his hunt for those responsible for his misery, his body changed into a more bestial form by the will of the woods themselves.
 
 It would be only a week before his first kill, the mercenaries that set the fire that took the lives of his family, he addorned his cloak with their bones and fashioned a mask from their skulls, feeding the remains to the soil. A day afterwards he reached one of the farmers, making sure to make their death as brutal as possible.
 
@@ -68,4 +66,6 @@ Oswald would earn his moniker from the state he left the bodies of his prey, a m
 
 Within a year from when his hunt for justice began, five of the farmers were dead, their farms now being retaken by the very woods they sought to destroy.
 
-It wouldn't be long before the forest he calls his home would be deemed a cursed place, with all mercenaries and hunters with a lick of self-preservation avoiding it as if the Devil himself had made the woods his home.
+It wouldn't be long before the forest he calls his home would be deemed a cursed place, with all mercenaries and hunters with a lick of self-preservation avoiding it as if the Devil himself had made the woods his home. 
+
+The "Blood Leafed Woods" as they would come to be known, are now home to many rare animals and a community of those who sought to escape the grasp of court, all thankful for Oswald's protection.
