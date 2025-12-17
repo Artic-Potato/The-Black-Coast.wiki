@@ -16,7 +16,7 @@ Encountering one is quite rare as they inhabit the deep forests of the region's 
 
 All medusas are an unfortunate tale of suffering in the form of a hybrid of humanoid and serpent.
 
-They are a primarily female, with an appearance that varies from monstrous serpentine humanoids to humanoids with some snake like traits, such as scaly skin, bifurcated tongues, tails, etc.
+They are primarily female, with an appearance that varies from monstrous serpentine humanoids to humanoids with some snake like traits, such as scaly skin, bifurcated tongues, tails, etc.
 
 Medusas are the result of a humanoid copulating, rarely willingly, with a Naga.
 
