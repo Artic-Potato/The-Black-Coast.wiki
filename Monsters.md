@@ -14,14 +14,18 @@ Encountering one is quite rare as they inhabit the deep forests of the region's 
 
 ## Medusas
 
-All medusas are an unfortunate tale of suffering in the form of a hybrid of humanoid and serpent of varying degrees.
+All medusas are an unfortunate tale of suffering in the form of a hybrid of humanoid and serpent.
 
-Primarily female, they are born from the copulation between a humanoid and a Naga, but they are rarely coceived from consensual relationships, as is to be expected when one of their parents is a demon of Lust and Greed. Though, different from what one would expect, medusas are not all like their demonic parent, most try to join the society their humanoid parent hails from, with varying degrees of success.
+They are a primarily female, with an appearance that varies from monstrous serpentine humanoids to humanoids with some snake like traits, such as scaly skin, bifurcated tongues, tails, etc.
 
-Medusas are affected by their Naga lineage in more than just appearance, they are affected by the sins of Lust and Greed, though not in the same manner as their progenitor. Many of those that join society see themselves using their "sinful" compulsions to aid others, such as deriving pleasure from the happiness of those around them.
+Medusas are the result of a humanoid copulating, rarely willingly, with a Naga.
 
-Unfortunately, not all are so kindly accepted, leading to those that are activelly despised, mistreated and harmed, many of those find themselves falling into the same pits of sin their naga parent spawned from, leading to the tales of the monstrous snake women that mercilessly devour any unfortunate enough to find themselves in their territory.
+The gestation itself can be quite harmful as the very essence of the Nagas is toxic to other creatures, but on the off chance the humanoid parent survives until birth is given, an egg, similar to that of a shake's, will be expelled, from which a larger than average baby will be born.
 
-The more a medusa falls into sinful despair, the more they resemble their naga parent, becoming increasingly more serpentine and monstrous. They may still be saved from the dark abyss they find themselves in, for as long as they have not fed on the flesh of another sentient being, the changes are not permanent.
+Medusas seldom have a good life, their very existence a reminder of the heinous act that gave them life, and are rarely accepted in whatever society their humanoid parent hails from.
 
-Very few have risked themselves to save a medusa.
+Their Naga lineage affects them in more than just appearance, as their essence courses through their veins, every part of a Medusa's body contains a powerful venom of varying effects able to kill even the most resilient of creatures. Not only that, this same essence binds them to the sins of Greed and Lust, whispering their repugnant voices into their minds since birth.
+
+Not all medusas give in to the whispers though, in fact, very few do, most fighting the urges throughout their long lives or falling to one of the other sins, most commonly the sin of wrath. Most that fall into the pits of sinful despair focus their rage onto either the society that refused them or the Naga that birthed their acursed existences.
+
+It is from this fall that the more monstrous medusas form, resembling their Naga parent more and more, until their body is almost fully serpentine in form. Though few would risk themselves for a medusa, one may still be saved from the depths they find themselves in, for as long as they have not fed upon the flesh of a sentient being, the changes are not permanent.
