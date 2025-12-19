@@ -2,15 +2,27 @@
 
 Though many of the traditional RPG enemies are present in this world, many of them are quite different from their traditional incarnations, be it by not being a common opponent or by their origins being cosiderably different.
 
+The star locks shown are made with the Old-School Essentials system by Gavin Norman in mind, but a relative power scale is also described.
+
 ## Black Hounds
 
 A variant of the more common Dire Wolf, they are only found in what is now the Raven's Roost region of the Black Coast.
 
 Their fur is such a deep black that it appears to drain the light from the surrounding area, they possess two to three pairs of deep crimson eyes upon their heads and can easily reach a speed of 45 miles an hour (72kmh).
 
-Being considerably larger than their more common cousins, easily reaching around 24ft in length and 12ft in height, they are fearsome beasts said to be the bastard children of Yaldeboth. Though their possible godly lineage is merely a theory, they do possess some magical properties, most notably their unaturaly silent steps and paralysing presence.
+Being considerably larger than their more common cousins, easily reaching around 24ft in length and 12ft in height, they are fearsome beasts said to be the bastard children of Yaldeboth. 
+
+Though their possible godly lineage is merely a theory, they do possess some magical properties, most notably their unaturaly silent steps and paralysing presence.
 
 Encountering one is quite rare as they inhabit the deep forests of the region's interior, but encountering one is considered to be quite the bad omen, assuming one survives the encounter.
+
+> **Black Hound** <br>
+> **AC** 0 [19] **HD** 9+2** (43hp) <br>
+> **THAC0** 11 [+8] <br>
+> **SV** D8 W9 P10 B11 S12 (9) <br>
+> **Att** 2 x claws (1d6), 1 x Bite (2d8) 
+> - Silent steps: Surprise on a roll of 1-4.
+> - Terrifying presence: Save Vs Paralysis or can't act this round.
 
 ## Medusas
 
