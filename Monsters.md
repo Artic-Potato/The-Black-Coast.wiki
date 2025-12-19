@@ -14,7 +14,7 @@ Being considerably larger than their more common cousins, easily reaching around
 
 Though their possible godly lineage is merely a theory, they do possess some magical properties, most notably their unaturaly silent steps and paralysing presence.
 
-Encountering one is quite rare as they inhabit the deep forests of the region's interior, but encountering one is considered to be quite the bad omen, assuming one survives the encounter.
+Encountering one is a rare event as they inhabit the deep forest of the region's interior, but doing so is considered a bad omen, assuming one survives the encounter.
 
 > **Black Hound** <br>
 > **AC** 0 [19] **HD** 9+2** (43hp) <br>
