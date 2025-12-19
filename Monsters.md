@@ -20,9 +20,10 @@ Encountering one is a rare event as they inhabit the deep forest of the region's
 > **AC** 0 [19] **HD** 9+2** (43hp) <br>
 > **THAC0** 11 [+8] <br>
 > **SV** D8 W9 P10 B11 S12 (9) <br>
-> **Att** 2 x claws (1d6), 1 x Bite (2d8) 
+> **Att** 2 x claws (1d6), 1 x Bite (2d8) <br>
+> **ML** 11 **AL** Neutral **XP** 2,300 **NA** 1d2 (1d4) **TT** B <br>
 > - Silent steps: Surprise on a roll of 1-4.
-> - Terrifying presence: Save Vs Paralysis or can't act this round.
+> - Terrifying presence: At the start of combat, Save Vs Paralysis or can't act this round.
 
 ## Medusas
 
