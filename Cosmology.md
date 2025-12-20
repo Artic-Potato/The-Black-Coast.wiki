@@ -8,10 +8,12 @@ The greater cosmic circles are that of Law, Neutrality and Chaos, within which a
 
 ### Law
 
-The circle of Law is one of absolute order or predictability, where all within it follow some sort of code or are universal forces that bind existence itself. Some of the more well known circles of Law are: <br>
+The circle of Law is one of absolute order or predictability, where all within it follow some sort of code or are universal forces that bind existence itself. Some of the more well known circles of Law are:
+
 - Death <br>
 - Time <br>
 - Justice <br>
+
 Though many more exist, with varying degrees of power and entities.
 
 #### The circle of Death
