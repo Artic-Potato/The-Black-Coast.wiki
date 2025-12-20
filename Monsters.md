@@ -48,14 +48,14 @@ Towering over most dragons, they are the fourth biggest of the greater dragons, 
 > **Flame Dragon** (It should be around the power of a high level dragon) <br>
 > **AC** -2 [21] **HD** 15+3*** (57hp) <br>
 > **Att** [2 x claws (1d8), 1 x Bite (4d12), Tails (3d10)], or breath weapon. <br>
-> **THAC0** 8 [+11] <br> **MV** 270' (90'), 450' (150') flying <br>
+> **THAC0** 8 [+11] **MV** 270' (90'), 450' (150') flying <br>
 > **SV** D4 W5 P6 B7 S8 (15) <br>
 > **ML** 11 **AL** Neutral **XP** 2,300 **NA** 1 (1d4) **TT** H <br>
 > - **Breath Weapon**: 150' line of concentrated heat.
 > - **Language and spells**: 80%; 5x 1st level, 5x 2nd level, 5x 3rd level, 4x 4th level, 3x 5th level, 2x 6th level.
 > - **Sleeping**: 15%.
 > - **Flame Body**: Any damage dealt by a source of fire or heat heals the dragon.
-> - **Dragon Fear**: At the start of combat, creatures within 300' of the Flame Dragon must Save Vs Paralysis or cannot act this round.
+> - **Dragon Fear**: At the start of combat, creatures within 300' of the Flame Dragon must Save Vs Paralysis or cannot act for 1d4 rounds.
 > - **Extreme Heat**: Any creature within 100' of the Flame Dragon that is not protected against fire takes 3d6 damage every round.
 
 #### Flood Dragons
