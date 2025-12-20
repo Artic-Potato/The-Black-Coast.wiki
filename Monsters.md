@@ -4,7 +4,7 @@ Though many of the traditional RPG enemies are present in this world, many of th
 
 ## Black Hounds
 
-A variant of the more common Dire Wolf, they are only found in what is now the Raven's Roost region of the Black Coast.
+A wolf-like beast larger than even the biggest Dire Wolf, they are only found in what is now the Raven's Roost region of the Black Coast.
 
 Their fur is such a deep black that it appears to drain the light from the surrounding area, they possess two to three pairs of deep crimson eyes upon their heads and can easily reach a speed of 45 miles an hour (72kmh).
 
@@ -22,6 +22,18 @@ Encountering one is a rare event as they inhabit the deep forest of the region's
 > **ML** 11 **AL** Neutral **XP** 2,300 **NA** 1d2 (1d4) **TT** B <br>
 > - Silent steps: Surprise on a roll of 1-4.
 > - Terrifying presence: At the start of combat, creatures within 30' of the Black Hound must Save Vs Paralysis or cannot act this round.
+
+## Dragons
+
+Though the most well known of the classic fantasy creatures are present, they too are substantially different from their more common incarnations.
+
+### Greater Dragons
+
+These are dragons of the elemental variety, spawning directly from the elemental planes. These being:
+
+#### Flame Dragons
+
+The most destructive of the Greater Dragons, these gargantuan beings of sentient flame are one of the most feared of the true dragons.
 
 ## Medusas
 
