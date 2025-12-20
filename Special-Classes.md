@@ -10,6 +10,8 @@ They are selected at a young age based on their arcane afinity, the process is m
 
 Due to the nature of the Evercity's depths, the longer one spends there, the higher the probability of becoming "Distorted", slowly transforming into a creature of the deep, very few retain their minds through this process, though some retain memories of their purpose, continuing to hunt and fight other creatures.
 
+The main class may be found [here](https://docs.google.com/document/d/1nfL9iLdIDPlCxh3smVFYTGiSYTwDtITM4hzMPQ2a2Lg/edit?usp=drive_link)
+
 ### Notable Orders
 
 #### The Executioners
@@ -23,6 +25,8 @@ Their simbol is the very ebony plate they wear, which should be enough warning t
 The order was founded by Finntan Morgan, one of the first Arcane Knights who, after losing all of his squad members to a great demon, would go on to spend 2 years in isolation inside his personal laboratory emerging only after succeeding in creating the first form of the Ebony alloy. Not long after, he would go on to found The Executioners alongside others that had lost their squads.
 
 Surprisingly, they possess the lowest in service mortality rate out of all the orders, unfortunately though, they also possess the highest "distortion" rate of the orders.
+
+The standalone class can be found [here](https://docs.google.com/document/d/1G6SJdqW9JVl9zMp0V8wo3mbVeu5RfPTu5fd2R_w0llA/edit?usp=drive_link)
 
 #### Our Martyred Lady
 
@@ -43,6 +47,8 @@ Flora knights are not an organized group, being more of a general ideal with fol
 These "knights" possess most of the same abilities as druids, but the magic of the forest has changed their very bodies, granting them additional abilities and physical traits, such as claws, fangs, wooden flesh, etc, these changes are as varied as the very nature they are sworn to protect.
 
 Flora knights are shapped by the area they inhabit and protect, a knight from a desert will be different from one that inhabits a forest.
+
+The standalone class can be found [here](https://docs.google.com/document/d/1YQiv9tpj4qcmV8S4vZ-M1XDIsyQqMROipq7DHTlI1zU/edit?usp=drive_link)
 
 ### Notable Members
 
