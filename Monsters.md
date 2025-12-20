@@ -8,7 +8,7 @@ A wolf-like beast larger than even the biggest Dire Wolf, they are only found in
 
 Their fur is such a deep black that it appears to drain the light from the surrounding area, they possess two to three pairs of deep crimson eyes upon their heads and can easily reach a speed of 45 miles an hour (72kmh).
 
-Being considerably larger than their more common cousins, easily reaching around 24ft in length and 12ft in height, they are fearsome beasts said to be the bastard children of Yaldeboth. 
+Being considerably larger than their more common cousins, easily reaching around 24ft (7.2m) in length and 12ft (3.6m) in height, they are fearsome beasts said to be the bastard children of Yaldeboth. 
 
 Though their possible godly lineage is merely a theory, they do possess some magical properties, most notably their unaturaly silent steps and paralysing presence.
 
@@ -27,13 +27,42 @@ Encountering one is a rare event as they inhabit the deep forest of the region's
 
 Though the most well known of the classic fantasy creatures are present, they too are substantially different from their more common incarnations.
 
+#### Dragon Hoards
+
+Greater Dragons possess the inate instinct to hoard material items, this is not only a way through which they stockpile food, but also the method through which they bind themselves to the material world. If a dragon's hoard is destroyed, or dispersed, the dragon will be forced back to the elemental plane from whence it came. 
+
+Their hoards are composed of objects that will not degrade easily, usually things that can withstand the dragon's presence, such as gems and metallic objects, but it is not uncommon for dragons to acquire magic items throughout their nigh immortal lives.
+
+Lesser dragons do not have the same instinct, but as most possess an animal-like mind, they tend to accumulate items from their prey and shiny things that catch their eye. Lesser dragon Hoards are primarily composed of bones and small trinkets, hardly being of much value.
+
 ### Greater Dragons
 
 These are dragons of the elemental variety, spawning directly from the elemental planes. These being:
 
 #### Flame Dragons
 
-The most destructive of the Greater Dragons, these gargantuan beings of sentient flame are one of the most feared of the true dragons.
+The most destructive of the Greater Dragons, these gargantuan beings of sentient flame are one of the most feared of the true dragons. Preferring to make their lairs around volcanoes and lava flows, they are known to cause the surrounding areas to slowly transform into volcanic deserts.
+
+Towering over most dragons, they are the fourth biggest of the greater dragons, being behind Typhonn, Flood and Stone dragons. These dragons do not stop growing for as long as they live. Though they appear to possess a pair of wings, those are not true wings, being merely composed of loose flames that exit the dragon's main body, even then, they are still capable of flight.
+
+> **Flame Dragon** (It should be around the power of a high level dragon) <br>
+> **AC** -2 [21] **HD** 15+3*** (57hp) <br>
+> **Att** [2 x claws (1d8), 1 x Bite (4d12), Tails (3d10)], or breath weapon. <br>
+> **THAC0** 8 [+11] <br> **MV** 270' (90'), 450' (150') flying <br>
+> **SV** D4 W5 P6 B7 S8 (15) <br>
+> **ML** 11 **AL** Neutral **XP** 2,300 **NA** 1 (1d4) **TT** H <br>
+> - **Breath Weapon**: 150' line of concentrated heat.
+> - **Language and spells**: 80%; 5x 1st level, 5x 2nd level, 5x 3rd level, 4x 4th level, 3x 5th level, 2x 6th level.
+> - **Sleeping**: 15%.
+> - **Flame Body**: Any damage dealt by a source of fire or heat heals the dragon.
+> - **Dragon Fear**: At the start of combat, creatures within 300' of the Flame Dragon must Save Vs Paralysis or cannot act this round.
+> - **Extreme Heat**: Any creature within 100' of the Flame Dragon that is not protected against fire takes 3d6 damage every round.
+
+#### Flood Dragons
+
+These sentient bodies of water are the second largest of the greater dragons, they tend to prey on ships and other aquatic creatures, making their lairs deep in the oceans.
+
+Due to their nature as aquatic beings, these dragons do not possess the ability to fly nor to move far beyond their waters
 
 ## Medusas
 
