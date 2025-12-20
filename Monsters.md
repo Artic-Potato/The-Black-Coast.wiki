@@ -2,8 +2,6 @@
 
 Though many of the traditional RPG enemies are present in this world, many of them are quite different from their traditional incarnations, be it by not being a common opponent or by their origins being cosiderably different.
 
-The star locks shown are made with the Old-School Essentials system by Gavin Norman in mind, but a relative power scale is also described.
-
 ## Black Hounds
 
 A variant of the more common Dire Wolf, they are only found in what is now the Raven's Roost region of the Black Coast.
@@ -16,7 +14,7 @@ Though their possible godly lineage is merely a theory, they do possess some mag
 
 Encountering one is a rare event as they inhabit the deep forest of the region's interior, but doing so is considered a bad omen, assuming one survives the encounter.
 
-> **Black Hound** <br>
+> **Black Hound** (It should be around the power of a low-mid level dragon) <br>
 > **AC** 0 [19] **HD** 9+2** (43hp) <br>
 > **Att** 2 x claws (1d6), 1 x Bite (2d8) <br>
 > **THAC0** 11 [+8] <br> **MV** 210' (70')
@@ -33,12 +31,14 @@ They are primarily female, with an appearance that varies from monstrous serpent
 
 Medusas are the result of a humanoid copulating, rarely willingly, with a Naga.
 
-The gestation itself can be quite harmful as the very essence of the Nagas is toxic to other creatures, but on the off chance the humanoid parent survives until birth is given, an egg, similar to that of a shake's, will be expelled, from which a larger than average baby will be born.
+The gestation itself is quite harmful due to the very essence of the Nagas being toxic to other creatures, on the off chance the humanoid parent survives, birth is given to an egg, similar to that of a shake's, from which a larger than average baby will be born.
 
 Medusas seldom have a good life, their very existence a reminder of the heinous act that gave them life, and are rarely accepted in whatever society their humanoid parent hails from.
 
 Their Naga lineage affects them in more than just appearance, as their essence courses through their veins, every part of a Medusa's body contains a powerful venom of varying effects able to kill even the most resilient of creatures. Not only that, this same essence binds them to the sins of Greed and Lust, whispering their repugnant voices into their minds since birth.
 
-Not all medusas give in to the whispers though, in fact, very few do, most fighting the urges throughout their long lives or falling to one of the other sins, most commonly the sin of wrath. Most that fall into the pits of sinful despair focus their rage onto either the society that refused them or the Naga that birthed their acursed existences.
+Not all medusas give in to the whispers though, in fact, very few do, most fighting the urges throughout their long lives or falling to one of the other sins, most commonly the sin of wrath. 
 
-It is from this fall that the more monstrous medusas form, resembling their Naga parent more and more, until their body is almost fully serpentine in form. Though few would risk themselves for a medusa, one may still be saved from the depths they find themselves in, for as long as they have not fed upon the flesh of a sentient being, the changes are not permanent.
+Most that fall into the pits of sinful despair focus their rage onto either the society that refused them or the Naga that birthed their acursed existences. It is from this fall that the more monstrous medusas form, resembling their Naga parent more and more, until their body is almost fully serpentine in form. 
+
+Though few would risk themselves for a medusa, one may still be saved from the depths they find themselves in, for as long as they have not fed upon the flesh of a sentient being, the changes are not permanent.
