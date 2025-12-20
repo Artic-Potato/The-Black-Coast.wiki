@@ -44,6 +44,12 @@ The children of infinity is the name by which the inhabitants of the Evercity ar
 
 They are reserved people, rarely leaving their ever expanding Eldritch home, but have been known quite kind, as is to be expected from people whose daily survival relies on cooperation. Do not mistake their kindness for tolerance though, as they have little to no patience for mistakes and incompetence.
 
+## Notable Members
+
+### Jonas The God Eater
+
+Jonas began his life as a simple adventurer in search for 
+
 # Lizardmen
 
 A semi prehistoric race of humanoid lizards, these massive creatures are the apex predators of both the North of the Black Coast and the south of the Blue Ice Tundra.
