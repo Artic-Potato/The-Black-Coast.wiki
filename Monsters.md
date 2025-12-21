@@ -37,7 +37,12 @@ Lesser dragons do not have the same instinct, but as most possess an animal-like
 
 ### Greater Dragons
 
-These are dragons of the elemental variety, spawning directly from the elemental planes. These being:
+These are dragons of the elemental variety, spawning directly from the elemental planes, these dragons are: Flame, Flood, Flora, Frost, Magma, Stone, Storm and Typhoon. They share some abilities among them, these being:
+
+- **Dragon Fear**: At the start of combat, all non Greater Dragon creatures within 300' of the Dragon must Save Vs Paralysis or cannot act for 1d4 rounds.
+- **Rebirth**: If the dragon's hoard is not destroyed, the dragon will return to the material plane in 1d6 weeks. Those carrying items that belonged to the hoard will feel compelled to reconstruct it.
+
+All greater dragons cause the area around which they make their lairs to be affected by constant natural disasters, such as heavy volcanic activity, tornadoes, blizzards, etc. These disasters grow stronger as the dragon gets older, but also the closer one is to the dragon itself.
 
 #### Flame Dragons
 
@@ -46,23 +51,38 @@ The most destructive of the Greater Dragons, these gargantuan beings of sentient
 Towering over most dragons, they are the fourth biggest of the greater dragons, being behind Typhonn, Flood and Stone dragons. These dragons do not stop growing for as long as they live. Though they appear to possess a pair of wings, those are not true wings, being merely composed of loose flames that exit the dragon's main body, even then, they are still capable of flight.
 
 > **Flame Dragon** (It should be around the power of a high level dragon) <br>
-> **AC** -2 [21] **HD** 15+3*** (57hp) <br>
+> **AC** -2 [21] **HD** 15+3*** (73hp) <br>
 > **Att** [2 x claws (1d8), 1 x Bite (4d12), Tails (3d10)], or breath weapon. <br>
 > **THAC0** 8 [+11] **MV** 270' (90'), 450' (150') flying <br>
 > **SV** D4 W5 P6 B7 S8 (15) <br>
-> **ML** 11 **AL** Neutral **XP** 2,300 **NA** 1 (1d4) **TT** H <br>
+> **ML** 11 **AL** Neutral **XP** 5,150 **NA** 1 (1d4) **TT** H <br>
 > - **Breath Weapon**: 150' line of concentrated heat.
 > - **Language and spells**: 80%; 5x 1st level, 5x 2nd level, 5x 3rd level, 4x 4th level, 3x 5th level, 2x 6th level.
-> - **Sleeping**: 15%.
+> - **Sleeping**: 10%.
 > - **Flame Body**: Any damage dealt by a source of fire or heat heals the dragon.
-> - **Dragon Fear**: At the start of combat, creatures within 300' of the Flame Dragon must Save Vs Paralysis or cannot act for 1d4 rounds.
 > - **Extreme Heat**: Any creature within 100' of the Flame Dragon that is not protected against fire takes 3d6 damage every round.
 
 #### Flood Dragons
 
 These sentient bodies of water are the second largest of the greater dragons, they tend to prey on ships and other aquatic creatures, making their lairs deep in the oceans.
 
-Due to their nature as aquatic beings, these dragons do not possess the ability to fly nor to move far beyond their waters
+Due to their nature as aquatic beings, these dragons do not possess the ability to fly nor to move far beyond their waters, but that is no reason to underestimate them, as they cause the seas where they make their lair be invaded in a perpetual maelstrom. Many coastal cities have been destroyed by a raging flood dragon.
+
+> **Flood Dragon** (It should be around the power of a high level dragon) <br>
+> **AC** -4 [23] **HD** 17+3*** (80hp) <br>
+> **Att** [2 x fins (1d8), 1 x bite (4d12), 1 x Tail (3d10)], or breath weapon. <br>
+> **THAC0** 8 [+11] **MV** 180' (60'), 450' (150') swimming <br>
+> **SV** D2 W3 P4 B5 S6 (17) <br>
+> **ML** 11 **AL** Neutral **XP** 6,600 **NA** 1 (1d4) **TT** H <br>
+> - **Breath Weapon**: 180' long 210' wide at the end, sonic wave.
+> - **Language and spells**: 100%; 6x 1st level, 5x 2nd level, 5x 3rd level, 4x 4th level, 3x 5th level, 3x 6th level.
+> - **Sleeping**: 10%.
+> - **Liquid Body**: The dragon is immune to physical damage, receives only half damage from sources of fire or heat, but receive and additional point of damage per die from electric and cold sources.
+> - **Swallow Whole** if the dragon hits with their bite attack, any creature within a 20' radius of the target must save Vs breath weapon or be swallowed alongside them. Swallowed creatures receive 4d8 points of damage per round and are digested in 1d4+1 turns.
+
+#### Flora Dragons
+
+One of the hybrid dragons, they combine the raw power of flood dragons with the resilience of stone dragons. Preferring to make their lairs deep in the wildernes, they are the only known dragons that do not bring disaster to the surrounding area, causing all plant life to burst with life, making simple woods into withycal forests in a matter of days.
 
 ## Medusas
 
