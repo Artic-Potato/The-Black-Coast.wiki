@@ -40,7 +40,7 @@ Lesser dragons do not have the same instinct, but as most possess an animal-like
 These are dragons of the elemental variety, spawning directly from the elemental planes, these dragons are: Flame, Flood, Flora, Frost, Magma, Stone, Storm and Typhoon. They share some abilities among them, these being:
 
 - **Dragon Fear**: At the start of combat, all non Greater Dragon creatures within 300' of the Dragon must Save Vs Paralysis or cannot act for 1d4 rounds.
-- **Rebirth**: If the dragon's hoard is not destroyed, the dragon will return to the material plane in 1d6 weeks. Those carrying items that belonged to the hoard will feel compelled to reconstruct it.
+- **Consume Elementals**: A greater dragons may consume an elemental of the same type within 400' of the dragon, recovering a number of hp equal to however many the elemental possessed.
 
 All greater dragons cause the area around which they make their lairs to be affected by constant natural disasters, such as heavy volcanic activity, tornadoes, blizzards, etc. These disasters grow stronger as the dragon gets older, but also the closer one is to the dragon itself.
 
