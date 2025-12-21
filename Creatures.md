@@ -1,6 +1,6 @@
-# Monsters
+# The inhabitants of the world
 
-Though many of the traditional RPG enemies are present in this world, many of them are quite different from their traditional incarnations, be it by not being a common opponent or by their origins being cosiderably different.
+Though many of the traditional RPG enemies are present in this world, many of them are quite different from their traditional incarnations, be it by not being a common opponent or by their origins being considerably different.
 
 ## Black Hounds
 
@@ -10,7 +10,7 @@ Their fur is such a deep black that it appears to drain the light from the surro
 
 Being considerably larger than their more common cousins, easily reaching around 24ft (7.2m) in length and 12ft (3.6m) in height, they are fearsome beasts said to be the bastard children of Yaldeboth. 
 
-Though their possible godly lineage is merely a theory, they do possess some magical properties, most notably their unaturaly silent steps and paralysing presence.
+Though their possible godly lineage is merely a theory, they do possess some magical properties, most notably their unnaturally silent steps and paralysing presence.
 
 Encountering one is a rare event as they inhabit the deep forest of the region's interior, but doing so is considered a bad omen, assuming one survives the encounter.
 
@@ -29,7 +29,7 @@ Though the most well known of the classic fantasy creatures are present, they to
 
 #### Dragon Hoards
 
-Greater Dragons possess the inate instinct to hoard material items, this is not only a way through which they stockpile food, but also the method through which they bind themselves to the material world. If a dragon's hoard is destroyed, or dispersed, the dragon will be forced back to the elemental plane from whence it came. 
+Greater Dragons possess the innate instinct to hoard material items, this is not only a way through which they stockpile food, but also the method through which they bind themselves to the material world. If a dragon's hoard is destroyed, or dispersed, the dragon will be forced back to the elemental plane from whence it came. 
 
 Their hoards are composed of objects that will not degrade easily, usually things that can withstand the dragon's presence, such as gems and metallic objects, but it is not uncommon for dragons to acquire magic items throughout their nigh immortal lives.
 
@@ -39,8 +39,8 @@ Lesser dragons do not have the same instinct, but as most possess an animal-like
 
 These are dragons of the elemental variety, spawning directly from the elemental planes, these dragons are: Flame, Flood, Flora, Frost, Magma, Stone, Storm and Typhoon. They share some abilities among them, these being:
 
-- **Dragon Fear**: At the start of combat, all non Greater Dragon creatures within 300' of the Dragon must Save Vs Paralysis or cannot act for 1d4 rounds.
-- **Consume Elementals**: A greater dragons may consume an elemental of the same type within 400' of the dragon, recovering a number of hp equal to however many the elemental possessed.
+- **Dragon Fear**: At the start of combat, all non-Greater Dragon creatures within 300' of the Dragon must Save Vs Paralysis or cannot act for 1d4 rounds.
+- **Consume Elementals**: A greater dragon may consume an elemental of the same type within 400' of the dragon, recovering a number of hp equal to however many the elemental possessed.
 
 All greater dragons cause the area around which they make their lairs to be affected by constant natural disasters, such as heavy volcanic activity, tornadoes, blizzards, etc. These disasters grow stronger as the dragon gets older, but also the closer one is to the dragon itself.
 
@@ -48,7 +48,7 @@ All greater dragons cause the area around which they make their lairs to be affe
 
 The most destructive of the Greater Dragons, these gargantuan beings of sentient flame are one of the most feared of the true dragons. Preferring to make their lairs around volcanoes and lava flows, they are known to cause the surrounding areas to slowly transform into volcanic deserts.
 
-Towering over most dragons, they are the fourth biggest of the greater dragons, being behind Typhonn, Flood and Stone dragons. These dragons do not stop growing for as long as they live. Though they appear to possess a pair of wings, those are not true wings, being merely composed of loose flames that exit the dragon's main body, even then, they are still capable of flight.
+Towering over most dragons, they are the fourth biggest of the greater dragons, being behind Typhoon, Flood and Stone dragons. These dragons do not stop growing for as long as they live. Though they appear to possess a pair of wings, those are not true wings, being merely composed of loose flames that exit the dragon's main body, even then, they are still capable of flight.
 
 > **Flame Dragon** (It should be around the power of a high level dragon) <br>
 > **AC** -2 [21] **HD** 15+3*** (73hp) <br>
@@ -66,7 +66,7 @@ Towering over most dragons, they are the fourth biggest of the greater dragons, 
 
 These sentient bodies of water are the second largest of the greater dragons, they tend to prey on ships and other aquatic creatures, making their lairs deep in the oceans.
 
-Due to their nature as aquatic beings, these dragons do not possess the ability to fly nor to move far beyond their waters, but that is no reason to underestimate them, as they cause the seas where they make their lair be invaded in a perpetual maelstrom. Many coastal cities have been destroyed by a raging flood dragon.
+Due to their nature as aquatic beings, these dragons do not possess the ability to fly nor to move far beyond their waters, but that is no reason to underestimate them, as they cause the seas where they make their lair to be enveloped in a perpetual maelstrom. Many coastal cities have been destroyed by a raging flood dragon.
 
 > **Flood Dragon** (It should be around the power of a high level dragon) <br>
 > **AC** -4 [23] **HD** 17+3*** (80hp) <br>
@@ -82,7 +82,7 @@ Due to their nature as aquatic beings, these dragons do not possess the ability 
 
 #### Flora Dragons
 
-One of the hybrid dragons, they combine the raw power of flood dragons with the resilience of stone dragons. Preferring to make their lairs deep in the wildernes, they are the only known dragons that do not bring disaster to the surrounding area, causing all plant life to burst with life, making simple woods into withycal forests in a matter of days.
+One of the hybrid dragons, they combine the raw power of flood dragons with the resilience of stone dragons. Preferring to make their lairs deep in the wilderness, they are the only known dragons that do not bring disaster to the surrounding area, causing all plant life to burst with life, making simple woods into mythical forests in a matter of days.
 
 ## Medusas
 
@@ -100,6 +100,6 @@ Their Naga lineage affects them in more than just appearance, as their essence c
 
 Not all medusas give in to the whispers though, in fact, very few do, most fighting the urges throughout their long lives or falling to one of the other sins, most commonly the sin of wrath. 
 
-Most that fall into the pits of sinful despair focus their rage onto either the society that refused them or the Naga that birthed their acursed existences. It is from this fall that the more monstrous medusas form, resembling their Naga parent more and more, until their body is almost fully serpentine in form. 
+Most that fall into the pits of sinful despair focus their rage onto either the society that refused them or the Naga that birthed their accursed existences. It is from this fall that the more monstrous medusas form, resembling their Naga parent more and more, until their body is almost fully serpentine in form. 
 
 Though few would risk themselves for a medusa, one may still be saved from the depths they find themselves in, for as long as they have not fed upon the flesh of a sentient being, the changes are not permanent.
