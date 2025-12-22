@@ -17,7 +17,7 @@ Encountering one is a rare event as they inhabit the deep forest of the region's
 > **Black Hound** (It should be around the power of a low-mid level dragon) <br>
 > **AC** 0 [19] **HD** 9+2** (43hp) <br>
 > **Att** 2 x claws (1d6), 1 x Bite (2d8) <br>
-> **THAC0** 11 [+8] <br> **MV** 210' (70')
+> **THAC0** 11 [+8] **MV** 210' (70') <br>
 > **SV** D8 W9 P10 B11 S12 (9) <br>
 > **ML** 11 **AL** Neutral **XP** 2,300 **NA** 1d2 (1d4) **TT** B <br>
 > - Silent steps: Surprise on a roll of 1-4.
