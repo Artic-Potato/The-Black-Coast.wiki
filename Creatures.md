@@ -77,7 +77,7 @@ Due to their nature as aquatic beings, these dragons do not possess the ability 
 > - **Breath Weapon**: 180' long 210' wide at the end, sonic wave.
 > - **Language and spells**: 100%; 6x 1st level, 5x 2nd level, 5x 3rd level, 4x 4th level, 3x 5th level, 3x 6th level.
 > - **Sleeping**: 10%.
-> - **Liquid Body**: The dragon is immune to physical damage, receives only half damage from sources of fire or heat, but receive and additional point of damage per die from electric and cold sources.
+> - **Liquid Body**: The dragon is immune to physical damage, receives only half damage from sources of fire or heat, but receive an additional point of damage per die from electric and cold sources.
 > - **Swallow Whole** if the dragon hits with their bite attack, any creature within a 20' radius of the target must save Vs breath weapon or be swallowed alongside them. Swallowed creatures receive 4d8 points of damage per round and are digested in 1d4+1 turns.
 
 #### Flora Dragons
